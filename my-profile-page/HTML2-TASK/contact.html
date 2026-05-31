@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Contact Form</h1>
+
+        <!-- Navigation -->
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <hr>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+
+        <section>
+
+            <form action="submit.php" method="post">
+
+                <!-- Full Name -->
+                <div>
+                    <label for="fullname">Full Name:</label><br>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <br>
+
+                <!-- Email -->
+                <div>
+                    <label for="email">Email:</label><br>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <br>
+
+                <!-- Password -->
+                <div>
+                    <label for="password">Password:</label><br>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter password"
+                        required>
+                </div>
+
+                <br>
+
+                <!-- Gender -->
+                <div>
+                    <label>Gender:</label><br>
+
+                    <input type="radio" name="gender" value="Male">
+                    Male
+
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </div>
+
+                <br>
+
+                <!-- Hobbies -->
+                <div>
+                    <label>Hobbies:</label><br>
+
+                    <input type="checkbox" name="hobby" value="Reading">
+                    Reading
+
+                    <input type="checkbox" name="hobby" value="Coding">
+                    Coding
+
+                    <input type="checkbox" name="hobby" value="Sports">
+                    Sports
+                </div>
+
+                <br>
+
+                <!-- Dropdown -->
+                <div>
+                    <label for="department">Department:</label><br>
+
+                    <select id="department" name="department">
+                        <option value="">Select Department</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Engineering">Engineering</option>
+                        <option value="Business">Business</option>
+                        <option value="Medicine">Medicine</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <!-- Text Area -->
+                <div>
+                    <label for="message">Message:</label><br>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        cols="40"
+                        placeholder="Enter your message">
+                    </textarea>
+                </div>
+
+                <br>
+
+                <!-- Submit Button -->
+                <div>
+                    <input type="submit" value="Submit Form">
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>Dev jachike 2026 Contact Page</p>
+    </footer>
+
+</body>
+</html>
